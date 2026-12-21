@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Minnie & Piyush Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+SUMMARY:Minnie & Piyush - Haldi (The Second Course)
+DESCRIPTION:Hosted by The Hasija Family. A Morning of Sunshine. Blessings, music and beautiful beginnings.
+LOCATION:Samskara Resort, Jaipur
+DTSTART:20270219T110000
+DTEND:20270219T150000
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

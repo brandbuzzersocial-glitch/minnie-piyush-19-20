@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Minnie & Piyush Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+SUMMARY:Minnie & Piyush - The Wedding (The Grand Finale)
+DESCRIPTION:Hosted by The Hasija Family. The arrival of the baraat marks the beginning of forever. 7:00 PM Baraat, 10:30 PM Pheras.
+LOCATION:Samskara Resort, Jaipur
+DTSTART:20270220T190000
+DTEND:20270221T020000
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
